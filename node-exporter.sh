@@ -31,6 +31,10 @@ NODE_EXPORTER_URL="https://github.com/prometheus/node_exporter/releases/download
 TMP_DIR="/tmp/node-exporter_tmp"
 SERVICE_FILE="/etc/systemd/system/node-exporter.service"
 
+
+# workdir as tmp
+cd /tmp/
+
 # Check if required commands exist
 echo "Checking required commands..."
 for cmd in curl tar systemctl useradd chown lsof; do
