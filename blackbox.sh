@@ -32,6 +32,10 @@ TMP_DIR="/tmp/blackbox_tmp"
 SERVICE_FILE="/etc/systemd/system/blackbox.service"
 CONFIG_FILE="$BLACKBOX_DIR/blackbox.yml"
 
+# workdir as tmp
+
+cd /tmp/
+
 # Check if required commands exist
 echo "Checking required commands..."
 for cmd in curl tar systemctl useradd chown; do
