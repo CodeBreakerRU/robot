@@ -27,7 +27,7 @@ echo "✓ Root privileges confirmed"
 # Variables
 USER_HOME="/home/node-exporter"
 NODE_EXPORTER_DIR="$USER_HOME/node-exporter"
-NODE_EXPORTER_URL="https://github.com/prometheus/node_exporter/releases/download/v1.9.1/node_exporter-1.9.1.linux-amd64.tar.gz"
+NODE_EXPORTER_URL="https://github.com/prometheus/node_exporter/releases/download/v1.13.1/node_exporter-1.13.1.linux-amd64.tar.gz"
 TMP_DIR="/tmp/node-exporter_tmp"
 SERVICE_FILE="/etc/systemd/system/node-exporter.service"
 
